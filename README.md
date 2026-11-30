@@ -140,6 +140,9 @@ The QA pass checked image loading, browser console/request errors, responsive ov
 
 - GitHub: [MuhammadShariquee](https://github.com/MuhammadShariquee)
 
+
+Currently its not a perfect one in progress
+
 For other contact and social links, visit the portfolio website.
 
 ---
